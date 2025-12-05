@@ -1,0 +1,11 @@
+{
+  "Hello": "Error calling Gemini API: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+  "weather in Tokyo": "Weather API key not set. Cannot get weather for tokyo",
+  "23*8": "Result: 184",
+  "543*34+64": "Result: 18526",
+  "wiki Python programming language": "Wikipedia summary for 'Python programming language': Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation.",
+  "wiki Music": "No page found for 'Music'",
+  "wiki AI": "Wikipedia summary for 'AI': The atmosphere of Earth consists of a layer of mixed gas (commonly referred to as air) that is retained by gravity, surrounding the Earth's surface. It contains variable quantities of suspended aerosols and particulates that create weather features such as clouds and hazes.",
+  "wiki Air": "Multiple options found for 'Air': ['Air (Maillol)', 'Air (painting)', 'Air (2005 film)', 'Air (2015 film)', 'Air (2023 American film)']",
+  "6722345543-545234+1234*876567": "Result: 7803483987"
+}
